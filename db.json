@@ -5,8 +5,8 @@
         {"id": "3", "author_id": "ameliawarner", "text": "Describe your relationship with JavaScript with one word."}
     ],
     "users": [
-        {"id": "johnsmith", "name": "John Smith", "email": "johnsmith@gmail.com"},
-        {"id": "carlanotarobot", "name": "Carla Notarobot", "email": "carlanotarobot@hotmail.com"},
-        {"id": "ameliawarner", "name": "Amelia Warner", "email": "ameliawarner@yahoo.com"}
+        {"id": "johnsmith", "name": "John Smith", "email": "johnsmith@gmail.com", "password": "demo-John-2026"},
+        {"id": "carlanotarobot", "name": "Carla Notarobot", "email": "carlanotarobot@hotmail.com", "password": "demo-Carla-2026"},
+        {"id": "ameliawarner", "name": "Amelia Warner", "email": "ameliawarner@yahoo.com", "password": "demo-Amelia-2026"}
     ]
 }
